@@ -65,7 +65,7 @@ Using Excel, the analysis aimed to:
 ✔ Evaluate sales performance across categories and platforms  
 ✔ Detect top-performing cities and states  
 ✔ Build a professional interactive dashboard  
-✔ Present insights for data-driven decision-making
+✔ Present insights for data-driven decision-making 
 
 ---
 
